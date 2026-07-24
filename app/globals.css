@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+@keyframes fadeUp { from { opacity:0; transform: translateY(28px); } to { opacity:1; transform: translateY(0); } }
+@keyframes floaty { 0%,100% { transform: translateY(0px); } 50% { transform: translateY(-10px); } }
+@keyframes revealText { from { opacity:0; transform: translateY(36px); filter: blur(8px); } to { opacity:1; transform: translateY(0); filter: blur(0); } }
+@keyframes blinkCursor { 0%, 45% { opacity:1; } 50%, 100% { opacity:0; } }
+@keyframes fallLand {
+  0% { opacity:0; transform: translateY(-46px) rotate(-2.5deg); }
+  55% { opacity:1; transform: translateY(4px) rotate(0.5deg); }
+  75% { transform: translateY(-3px); }
+  100% { opacity:1; transform: translateY(0) rotate(0deg); }
+}
+@keyframes fallLandHeavy {
+  0% { opacity:0; transform: translateY(-90px) rotate(-2deg); }
+  52% { opacity:1; transform: translateY(8px) rotate(0.5deg); }
+  60% { transform: translateY(-5px) translateX(-4px) rotate(-0.5deg); }
+  68% { transform: translateY(3px) translateX(4px) rotate(0.5deg); }
+  76% { transform: translateY(-2px) translateX(-2px); }
+  100% { opacity:1; transform: translateY(0) translateX(0) rotate(0deg); }
+}
+@keyframes crackFlash {
+  0%, 50% { opacity:0; transform: scaleX(0); }
+  58% { opacity:1; transform: scaleX(1); }
+  100% { opacity:1; transform: scaleX(1); }
+}
+@keyframes slideInLeft { from { opacity:0; transform: translateX(-60px); } to { opacity:1; transform: translateX(0); } }
+@keyframes slideInRight { from { opacity:0; transform: translateX(60px); } to { opacity:1; transform: translateX(0); } }
+
+html { scroll-behavior: smooth; }
+body { margin:0; background: oklch(0.99 0 0); }
+::selection { background: oklch(0.15 0 0); color: oklch(0.99 0 0); }
