@@ -19,7 +19,7 @@ const TIMELINE = [
   },
   {
     period: "June 2026",
-    title: "Software Development Intern — Glosix Systems",
+    title: "Software Development Intern \u2014 Glosix Systems",
     paragraphs: [
       "Interned at Glosix Systems, gaining real-world development and teamwork experience.",
     ],

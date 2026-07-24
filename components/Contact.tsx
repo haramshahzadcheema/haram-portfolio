@@ -1,4 +1,4 @@
-﻿"use client";
+"use client";
 
 import { useEffect, useRef, useState } from "react";
 
@@ -194,11 +194,11 @@ export default function Contact() {
             alignSelf: "flex-start",
           }}
         >
-          {status === "sending" ? "Sendingâ€¦" : "Send message"}
+          {status === "sending" ? "Sending…" : "Send message"}
         </button>
         {status === "sent" && (
           <div style={{ fontSize: 14, color: "oklch(0.45 0.12 150)" }}>
-            Thanks â€” your message is on its way to me.
+            Thanks {"\u2014"} your message is on its way to me.
           </div>
         )}
         {status === "error" && (
@@ -222,4 +222,3 @@ const inputStyle: React.CSSProperties = {
   color: "oklch(0.15 0 0)",
   boxSizing: "border-box",
 };
-

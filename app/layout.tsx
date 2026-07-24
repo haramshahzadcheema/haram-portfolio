@@ -2,25 +2,25 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://haramshahzadcheema.com"),
+  metadataBase: new URL("https://haram-portfolio-lake.vercel.app"),
   title: {
-    default: "Haram Shahzad Cheema — Software Engineer",
-    template: "%s — Haram Shahzad Cheema",
+    default: "Haram Shahzad Cheema \u2014 Software Engineer",
+    template: "%s \u2014 Haram Shahzad Cheema",
   },
   description:
     "Computer Science student at NUST building software, AI, and full-stack projects.",
   openGraph: {
-    title: "Haram Shahzad Cheema — Software Engineer",
+    title: "Haram Shahzad Cheema \u2014 Software Engineer",
     description:
       "Computer Science student at NUST building software, AI, and full-stack projects.",
-    url: "https://haramshahzadcheema.com",
+    url: "https://haram-portfolio-lake.vercel.app",
     siteName: "Haram Shahzad Cheema",
     type: "website",
     images: [{ url: "/uploads/hero-portrait.png", width: 1200, height: 1200 }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Haram Shahzad Cheema — Software Engineer",
+    title: "Haram Shahzad Cheema \u2014 Software Engineer",
     description:
       "Computer Science student at NUST building software, AI, and full-stack projects.",
     images: ["/uploads/hero-portrait.png"],
@@ -36,6 +36,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <head>
+        <meta charSet="utf-8" />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
         <link
